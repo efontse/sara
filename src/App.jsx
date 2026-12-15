@@ -614,9 +614,7 @@ function GallerySection() {
         </div>
 
         <Reveal delay={0.2}>
-          <p className="gallery-note">
-            Astuce : remplace les images dans <code>src/config.js</code> (section <code>GALLERY</code>) pour afficher tes propres souvenirs.
-          </p>
+          
         </Reveal>
       </div>
     </section>
