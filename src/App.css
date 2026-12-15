@@ -179,12 +179,12 @@
 .section {
   position: relative;
   z-index: 2;
-  padding: 96px 0;
+  padding: 62px 0;
 }
 
 .section-heading {
   text-align: center;
-  margin-bottom: 52px;
+  margin-bottom: 36px;
 }
 
 .section-kicker {
@@ -507,7 +507,7 @@
    HEART NOTE / MESSAGE CARD
    ========================================== */
 .section-heart {
-  padding-top: 72px;
+  padding-top: 26px;
 }
 
 .lux-card {
@@ -625,11 +625,11 @@
 }
 
 .heart-action {
-  margin-top: 38px;
+  margin-top: 26px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
 }
 
 .heart-action-hint {
@@ -673,7 +673,7 @@
    GALLERY
    ========================================== */
 .section-gallery {
-  padding-top: 72px;
+  padding-top: 46px;
 }
 
 .gallery-grid {
@@ -792,7 +792,7 @@
 }
 
 .gallery-note {
-  margin: 30px auto 0;
+  margin: 18px auto 0;
   text-align: center;
   font-size: 0.82rem;
   color: #9A8690;
@@ -805,8 +805,8 @@
    LETTER / ENVELOPE
    ========================================== */
 .section-letter {
-  padding-top: 72px;
-  padding-bottom: 80px;
+  padding-top: 48px;
+  padding-bottom: 54px;
 }
 
 .envelope-scene {
@@ -997,7 +997,7 @@
 }
 
 .envelope-hint {
-  margin-top: 28px;
+  margin-top: 16px;
   font-size: 0.82rem;
   color: #9A828C;
   letter-spacing: 0.02em;
@@ -1082,8 +1082,8 @@
    CAKE / WISH
    ========================================== */
 .section-cake {
-  padding-top: 72px;
-  padding-bottom: 90px;
+  padding-top: 44px;
+  padding-bottom: 56px;
 }
 
 .cake-stage {
@@ -1330,7 +1330,7 @@
 }
 
 .cake-wish-message {
-  margin: 28px auto 0;
+  margin: 16px auto 0;
   max-width: 600px;
   font-family: var(--serif);
   font-size: clamp(1.35rem, 3vw, 1.9rem);
@@ -1344,7 +1344,7 @@
    FINALE
    ========================================== */
 .section-finale {
-  padding: 110px 0 90px;
+  padding: 56px 0 48px;
   overflow: hidden;
   background: linear-gradient(180deg, rgba(249, 228, 232, 0.25) 0%, rgba(244, 201, 210, 0.22) 50%, rgba(255, 249, 245, 0.4) 100%);
 }
@@ -1439,7 +1439,7 @@
 .footer {
   position: relative;
   z-index: 2;
-  padding: 36px 0 46px;
+  padding: 22px 0 30px;
   border-top: 1px solid rgba(234, 214, 181, 0.45);
   background: rgba(255, 249, 245, 0.5);
 }
@@ -1559,12 +1559,12 @@
 
 @media (max-width: 800px) {
   .section {
-    padding: 76px 0;
+    padding: 46px 0;
   }
 
   .hero {
     min-height: auto;
-    padding: 110px 20px 64px;
+    padding: 96px 20px 50px;
   }
 
   .hero-inner {
@@ -1594,6 +1594,16 @@
   .hero-name {
     font-size: clamp(1.45rem, 6vw, 2.2rem);
     overflow-wrap: anywhere;
+  }
+
+  .section-heart {
+    padding-top: 14px;
+  }
+
+  .section-gallery,
+  .section-letter,
+  .section-cake {
+    padding-top: 30px;
   }
 
   .heart-signature-block {
@@ -1629,11 +1639,11 @@
   }
 
   .section {
-    padding: 64px 0;
+    padding: 38px 0;
   }
 
   .section-heading {
-    margin-bottom: 38px;
+    margin-bottom: 28px;
   }
 
   .section-kicker {
@@ -1643,7 +1653,7 @@
   }
 
   .hero {
-    padding: 96px 14px 46px;
+    padding: 78px 14px 34px;
   }
 
   .hero-inner {
@@ -1708,7 +1718,7 @@
     max-width: 100%;
     margin-left: auto;
     margin-right: auto;
-    padding: 28px 20px;
+    padding: 22px 20px;
     border-radius: 24px;
   }
 
